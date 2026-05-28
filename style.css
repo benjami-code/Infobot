@@ -1,0 +1,65 @@
+/* Estilo b�sico para Infobot */
+html {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0d2963;
+  color: #1f2937;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 1.8rem 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem 2rem;
+  display: grid;
+  gap: 1.6rem;
+}
+main h2 {
+  color: #1d4ed8;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+main div {
+  background: #7d53a1;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+main div img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 1rem;
+}
+main h3 {
+  margin: 0 0 0.6rem;
+  color: #4338ca;
+}
+main p {
+  line-height: 1.65;
+  margin: 0;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #e0e7ff;
+  color: #334155;
+}
+
